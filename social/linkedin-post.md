@@ -2,7 +2,7 @@
 
 If you've ever asked ChatGPT or Claude "which code section covers this?", you've probably had this happen.
 
-You get a clean, confident answer. IMC 607.4.2. Sounds right. Then you open the code and the section either says something else or doesn't exist at all.
+You get a clean, confident section number. Sounds right. Then you open the code and the section either says something else or doesn't exist at all.
 
 In MEP review, that's worse than no answer. A wrong citation in a review comment or an RFI response costs time and credibility.
 
