@@ -1,0 +1,21 @@
+# Demo input (fictional)
+
+> Fictional keynotes written for this demo. They do not come from any real project, client or employer.
+
+**Prompt used:**
+
+```
+Use the mep-code-reference skill.
+
+Project location: a commercial building in Ohio (state-regulated commercial construction)
+Mode: Quick Review
+
+Text to check:
+1  STEAM HUMIDIFIER DISPERSION MANIFOLD IN SUPPLY DUCT. PIPE MANIFOLD DRAIN PAN AND
+   DUCT LOW-POINT DRAIN TO NEAREST FLOOR DRAIN. STEAM TRAP PER MANUFACTURER.
+   STAINLESS STEEL DUCT 5 FT DOWNSTREAM AND 3 FT UPSTREAM OF MANIFOLD. ACCESS DOORS
+   UPSTREAM AND DOWNSTREAM. DRIP PAN UNDER DUCT; SEE PLUMBING FOR PAN DRAIN.
+2  UNDERCUT DOORS FOR TRANSFER AIR. SEE DOOR SCHEDULE.
+3  SUPPLY GRILLES ON ROUND DUCT ANGLED 45 DEGREES DOWN, TYPICAL.
+4  ELECTRIC UNIT HEATER. KEEP MANUFACTURER'S REQUIRED CLEARANCES.
+```
